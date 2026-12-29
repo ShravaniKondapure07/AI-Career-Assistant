@@ -1,6 +1,11 @@
+```txt
 streamlit
 pandas
 numpy
 pypdf
-python-docx
-plotly
+google-genai
+python-dotenv
+matplotlib
+seaborn
+streamlit-autorefresh
+```
