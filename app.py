@@ -1261,11 +1261,24 @@ if menu == "Home":
         )
 
     else:
+        st.markdown(
+    """
+    <div style="
+        background-color: #1B2734;
+        color: #E8EDF4;
+        border: 1px solid #426D9F;
+        border-radius: 10px;
+        padding: 14px 18px;
+        font-size: 15px;
+        margin: 10px 0;
+    ">
+        Upload your resume using the sidebar uploader to get started.
+    </div>
+    """,
+    unsafe_allow_html=True
+)
 
-        st.info(
-            "Upload your resume using the sidebar uploader to get started."
-        )
-
+        
     st.divider()
 
     st.markdown("### Explore Your Workspace")
