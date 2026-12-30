@@ -490,6 +490,87 @@ div[data-testid="stSelectbox"] [data-baseweb="select"] span {
     color: #FFFFFF !important;
     -webkit-text-fill-color: #FFFFFF !important;
 }
+/* =====================================
+   GLOBAL STREAMLIT NOTIFICATION STYLING
+===================================== */
+
+/* Success, Info, Warning and Error messages */
+[data-testid="stAlert"],
+[data-testid="stNotification"],
+div[data-baseweb="notification"] {
+    background-color: #1B2734 !important;
+    border: 1px solid #426D9F !important;
+    border-radius: 10px !important;
+    color: #E8EDF4 !important;
+}
+
+/* Notification text */
+[data-testid="stAlert"] *,
+[data-testid="stNotification"] *,
+div[data-baseweb="notification"] * {
+    color: #E8EDF4 !important;
+    -webkit-text-fill-color: #E8EDF4 !important;
+}
+
+/* =====================================
+   GENERATED ANSWER AND SUGGESTION BOXES
+===================================== */
+
+/* Bordered content containers */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: #1B2734 !important;
+    border: 1px solid #426D9F !important;
+    border-radius: 12px !important;
+    color: #E8EDF4 !important;
+}
+
+/* Text inside generated content containers */
+[data-testid="stVerticalBlockBorderWrapper"] p,
+[data-testid="stVerticalBlockBorderWrapper"] span,
+[data-testid="stVerticalBlockBorderWrapper"] strong,
+[data-testid="stVerticalBlockBorderWrapper"] li,
+[data-testid="stVerticalBlockBorderWrapper"] div {
+    color: #E8EDF4 !important;
+}
+
+/* Markdown content */
+[data-testid="stMarkdownContainer"] {
+    color: #E8EDF4 !important;
+}
+
+[data-testid="stMarkdownContainer"] p,
+[data-testid="stMarkdownContainer"] li,
+[data-testid="stMarkdownContainer"] strong {
+    color: #E8EDF4 !important;
+}
+
+/* =====================================
+   STREAMLIT CODE AND OUTPUT BLOCKS
+===================================== */
+
+[data-testid="stCode"],
+[data-testid="stCodeBlock"] {
+    background-color: #1B2734 !important;
+    color: #E8EDF4 !important;
+}
+
+[data-testid="stCode"] *,
+[data-testid="stCodeBlock"] * {
+    color: #E8EDF4 !important;
+}
+
+/* =====================================
+   STREAMLIT STATUS MESSAGES
+===================================== */
+
+[data-testid="stStatusWidget"] {
+    background-color: #1B2734 !important;
+    color: #E8EDF4 !important;
+}
+
+[data-testid="stStatusWidget"] * {
+    color: #E8EDF4 !important;
+}
 
 </style>
 """)
