@@ -2519,6 +2519,44 @@ elif menu == "Progress Tracker":
         font-weight: 700;
         margin-top: 12px;
     }
+    /* =====================================
+   INFO, SUCCESS, WARNING AND ERROR BOXES
+===================================== */
+
+[data-testid="stAlert"] {
+    background-color: #1B2734 !important;
+    border: 1px solid #426D9F !important;
+    border-radius: 10px !important;
+}
+
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] span,
+[data-testid="stAlert"] div {
+    color: #E8EDF4 !important;
+}
+
+/* =====================================
+   SIDEBAR EXPAND / COLLAPSE CONTROL
+===================================== */
+
+[data-testid="stSidebarCollapseButton"],
+[data-testid="stSidebarCollapsedControl"] {
+    visibility: visible !important;
+    display: flex !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stSidebarCollapseButton"] button,
+[data-testid="stSidebarCollapsedControl"] button {
+    color: #E8EDF4 !important;
+    background-color: #1B2734 !important;
+}
+
+[data-testid="stSidebarCollapseButton"] svg,
+[data-testid="stSidebarCollapsedControl"] svg {
+    fill: #E8EDF4 !important;
+    color: #E8EDF4 !important;
+}
 
     </style>
     """, unsafe_allow_html=True)
