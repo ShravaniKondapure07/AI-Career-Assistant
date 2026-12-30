@@ -1,4 +1,3 @@
-```txt
 streamlit
 pandas
 numpy
@@ -8,4 +7,3 @@ python-dotenv
 matplotlib
 seaborn
 streamlit-autorefresh
-```
