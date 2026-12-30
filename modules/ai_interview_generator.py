@@ -3,6 +3,7 @@ import os
 import json
 import re
 import time
+import streamlit as st
 
 from dotenv import load_dotenv
 from google import genai
@@ -10,7 +11,13 @@ from google import genai
 
 load_dotenv()
 
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+try:
+    GEMINI_API_KEY = st.secrets.get("GEMINI_API_KEY", "")
+except Exception:
+    GEMINI_API_KEY = ""
+
+if not GEMINI_API_KEY:
+    GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 MODEL_NAME = "gemini-3.5-flash-lite"
 
 MAX_RETRIES = 3
